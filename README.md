@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-Este projeto, em Python, foi criado para praticar a estrutura de repetição FOR
+Este projeto, em Python 🐍, foi criado para praticar a estrutura de repetição FOR
 
 🀄 O programa solicita nome, idade e pergunta sobre o grau de satisfação com o atendimento (1- Excelente;2- Bom; 3- Ruim) e dever ser aplicado em 50 entrevistas. Ao final, consolidar as opiniões Excelentes e Ruins.
 
