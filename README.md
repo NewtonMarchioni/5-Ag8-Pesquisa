@@ -12,8 +12,11 @@ Este projeto, em Python 🐍, foi criado para praticar a estrutura de repetiçã
 
 👾 Para os cálculos:
     1. Necessitamos de 3 contadores para as respostas Excelente, Bom e Ruim, iniciando em zero.
+    
     qtd_excelente = 0
+    
     qtd_bom = 0
+    
     qtd_ruim = 0
 
     2. Utilizamos a estrutura FOR para que o programa contar as 50 pesquisas aplicadas.
